@@ -33,6 +33,8 @@
 ==input==
 *[https://github.com/Linkstec-3BU/2017-TRAINEE/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E/%E6%A9%9F%E8%83%BD%E3%81%AE%E8%A6%81%E6%B1%82.xlsx  需求说明]
 *按照需求说明开发两个工具
+**Excel2Db  将Excel中的表的信息登录或者更新到DB中
+**CheckDbWithExcel 将Excel中指定的数据和DB中进行比较，将比较的结果输出
 *两个工具的入力文件分别是
 **[https://github.com/Linkstec-3BU/2017-TRAINEE/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E/Excel2Db_SAMPLE.xlsx Excel2Db]
 **[https://github.com/Linkstec-3BU/2017-TRAINEE/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E/CheckDbWithExcel_SAMPLE%20.xlsx CheckDbWithExcel_SAMPLE]
