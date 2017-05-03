@@ -35,12 +35,12 @@
 ==output==
 *你写的代码最重要
 **代码都存放在github中
-**[https://github.com/Linkstec-3BU/2017-TRAINEE URL]
-**
+**[git@github.com:Linkstec-3BU/2017-TRAINEE.git GitURL]
+**请再各自组里面以自己的姓名全拼字母建立目录，将写的代码都checkin进去
 *以及在整个过程中你展现出来的个人方面的优点
 
-==git客户端的安装==
-#安装git [Link]
+==TortoiseGit 客户端的安装==
+#安装git [https://github-cloud.s3.amazonaws.com/releases/23216272/7defa9d6-1a28-11e7-8fc3-f378aa752865.exe?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAISTNZFOVBIJMK3TQ%2F20170503%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20170503T130815Z&X-Amz-Expires=300&X-Amz-Signature=8f22953b8928f399944365fb357eeb28439d2555c94870bf2f149e96dd172379&X-Amz-SignedHeaders=host&actor_id=15363818&response-content-disposition=attachment%3B%20filename%3DGit-2.12.2.2-64-bit.exe&response-content-type=application%2Foctet-stream Link（64bits）]
 #安装TortoiseGit [https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-2.4.0.2-64bit.msi  Link(64bits)]，[https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-2.4.0.2-64bit.msi Link(32bits)]
 #安装TortoiseGit中文语言包 [https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-LanguagePack-2.4.0.0-64bit-zh_CN.msi Link(64bits)]，[https://download.tortoisegit.org/tgit/2.4.0.0/TortoiseGit-LanguagePack-2.4.0.0-32bit-zh_CN.msi Link(32bits)]
 
