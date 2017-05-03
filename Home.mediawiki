@@ -31,11 +31,16 @@
 *评委是总推进人，班主任，班长组成三类人员组成
 
 ==input==
+*[https://github.com/Linkstec-3BU/2017-TRAINEE/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E/%E6%A9%9F%E8%83%BD%E3%81%AE%E8%A6%81%E6%B1%82.xlsx  需求说明]
+*按照需求说明开发两个工具
+*两个工具的入力文件分别是
+**[https://github.com/Linkstec-3BU/2017-TRAINEE/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E/Excel2Db_SAMPLE.xlsx Excel2Db]
+**[https://github.com/Linkstec-3BU/2017-TRAINEE/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E/CheckDbWithExcel_SAMPLE%20.xlsx CheckDbWithExcel_SAMPLE]
 
 ==output==
 *你写的代码最重要
 **代码都存放在github中
-**[git@github.com:Linkstec-3BU/2017-TRAINEE.git GitURL]
+**[https://github.com/Linkstec-3BU/2017-TRAINEE GitURL]
 **请再各自组里面以自己的姓名全拼字母建立目录，将写的代码都checkin进去
 *以及在整个过程中你展现出来的个人方面的优点
 
